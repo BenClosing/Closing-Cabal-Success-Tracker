@@ -18,9 +18,10 @@ createRoot(document.getElementById("root")).render(
       boxSizing: "border-box",
     }}
   >
-    <img src={LOGO} alt="Closing Cabal" style={{ width: "280px", maxWidth: "82%", height: "auto", marginBottom: "26px" }} />
-    <p style={{ fontSize: "1.25rem", fontWeight: 600, letterSpacing: "0.01em", margin: 0, color: "#e6f1f5" }}>
-      This site is no longer active.
+    <img src={LOGO} alt="Closing Cabal" style={{ width: "260px", maxWidth: "80%", height: "auto", marginBottom: "28px" }} />
+    <p style={{ fontSize: "1.0625rem", lineHeight: 1.7, margin: 0, maxWidth: "620px", color: "#e6f1f5" }}>
+      This site is no longer active. I built it to make it easier for every student to find what they needed when getting started with HTS. Since Hudson and I are no longer working together, I'm taking it down. Hudson always does the right thing, and coaching calls should resume soon for everyone. If you ever have sales questions, feel free to reach out. Best of luck. Stay locked in, and you'll get a lot out of what Hudson has built.
     </p>
+    <p style={{ fontSize: "1.0625rem", fontWeight: 700, color: "#22d3ee", marginTop: "22px", marginBottom: 0 }}>- Ben</p>
   </div>
 );
